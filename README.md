@@ -4,7 +4,7 @@
 
 **Builder handle:** `KleosAphthiton`  
 **Focus:** Runtime smart contract defense, DeFi security research, Foundry benchmarks.  
-**Contact:** KleosAphthiton@proton.me · X: https://x.com/kleosaphthiton_
+**Contact:** 0xkleos@proton.me · X: https://x.com/kleosaphthiton_
 
 ---
 
